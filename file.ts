@@ -2,3 +2,4 @@
 // It ensures that <tsconfigRootDir>/file.ts is included in the project for type-aware linting.
 export const workaround = true;
 // CLA test
+// CLA test 2
